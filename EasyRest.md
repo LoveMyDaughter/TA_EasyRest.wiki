@@ -23,4 +23,4 @@
 *   Steps  to deploy
 
 Product Repo:
-[Product repo:](https://bitbucket.org/katemalash/easyrest/src/master/)](https://bitbucket.org/katemalash/easyrest/src/master/)
+[(https://bitbucket.org/katemalash/easyrest/src/master/)](https://bitbucket.org/katemalash/easyrest/src/master/)
