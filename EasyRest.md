@@ -1,10 +1,10 @@
 ## Restaurant platform for serving and ordering food
 
-Product goals ( for consumers / workers / owners )
-  - Order food
-  - Сustomer service
-  - Add restaurants. Sell food. 
-  - Hiring workers
+### Product goals ( for consumers / workers / owners )
+*   - Order food
+*   - Сustomer service
+*   - Add restaurants. Sell food. 
+*   - Hiring workers
 
 Functionality ( for simple user / architect / business )
   - Architecture (Frontend /  Backend / DB)
