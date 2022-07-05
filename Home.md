@@ -7,7 +7,7 @@ Product description
 Easyrest product description
 
 ## Tools
-* [NUnit](./wiki/NUnit)
+* [NUnit](./NUnit)
 * [Selenium](../Selenium)
 * [ReportPortal](../ReportPortal)
 * [Console runner](../ConsoleRunner)
