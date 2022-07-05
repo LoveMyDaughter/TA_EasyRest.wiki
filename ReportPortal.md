@@ -1,0 +1,1 @@
+## This tool collects test reports
