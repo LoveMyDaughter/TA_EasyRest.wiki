@@ -3,7 +3,7 @@ Welcome to the TA_EasyRest wiki!
 ## Description
 Product description
 
-## [Easyrest](../EasyRest)
+## [Easyrest](./EasyRest)
 Easyrest product description
 
 ## Tools
