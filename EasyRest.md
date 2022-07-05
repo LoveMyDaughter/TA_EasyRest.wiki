@@ -21,3 +21,6 @@
 *   Allocation
 *   Requirements
 *   Steps  to deploy
+
+Repo:
+[Product repo:](https://bitbucket.org/katemalash/easyrest/src/master/)
