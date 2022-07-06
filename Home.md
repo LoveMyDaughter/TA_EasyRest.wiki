@@ -19,7 +19,8 @@ Github, VisualStudio 2022, Chrome
 * [Console runner](./ConsoleRunner)
 
 ## DevTeam
+### RV-093.Net Team-1
 * Andrii Shalavylo
 * Anton Tsvihun
 * Sofia Stetsyuk
-* Rezhytska Tetiana
+* Tetiana Rezhytska
