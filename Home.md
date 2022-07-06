@@ -9,10 +9,17 @@ Main [test plan](./TestPlan)
 ## Easyrest
 Product to be tested: [Easyrest](./EasyRest)
 
-
+## Working environment
+Github, VisualStudio 2022, Chrome
 
 ## Tools
 * [NUnit](./NUnit)
 * [Selenium](./Selenium)
 * [ReportPortal](./ReportPortal)
 * [Console runner](./ConsoleRunner)
+
+## DevTeam
+* Andrii Shalavylo
+* Anton Tsvihun
+* Sofia Stetsyuk
+* Rezhytska Tetiana
