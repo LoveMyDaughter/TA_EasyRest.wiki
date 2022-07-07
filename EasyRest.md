@@ -27,6 +27,10 @@ Database engine is Postgres
 * * Add item to cart
 
 * Client (Order food, create restaurant(become an owner) )
+* * Log in
+* * Choose restaurant
+* * Add item to cart
+* * Submit order
 * * 
 
 * Owner (Manage his restaurants)
