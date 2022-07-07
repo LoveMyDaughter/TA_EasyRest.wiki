@@ -54,24 +54,23 @@ Database engine is Postgres
 * * Log in
 * * Choose restaurant
 * * Add item to cart
-* * Submit order
-* * Delete order (submitted) !check
-* * Decline order (resubmitted) !check
-* * Reorder !check
+* * ~~Submit order~~
+* * ~~Delete order (submitted)~~
+* * ~~Decline order (unsubmitted)~~
+* * ~~Reorder~~
 * * Restore (archived) restaurant
 * * Change rest. status (Approve/Disapprove)
 * * Change client status (ban/unban)
 * * Change owner status (ban/unban)
 
-
 * Admin
 * * Log in
 * * Choose restaurant
 * * Add item to cart
-* * Submit order
-* * Delete order (submitted) !check
-* * Decline order (resubmitted) !check
-* * Reorder !check
+* * ~~Submit order~~
+* * ~~Delete order (submitted)~~
+* * ~~Decline order (unsubmitted)~~
+* * ~~Reorder~~
 * * Change client status (ban/unban)
 * * Change owner status (ban/unban)
 * * Change moderator status (ban/unban)
@@ -84,11 +83,12 @@ Database engine is Postgres
 * * Accept order
 * * Assign order
 
-* Waiter (Process the orders)
+* Waiter
+* * Log in
+* * Choose restaurant
+* * Add item to cart
 * * Start order
 * * Close order
-
-*   Components/Modules (Reg, restaurants, menus, categories...)
 
 ### Technical Capabilities
 *   Register user
