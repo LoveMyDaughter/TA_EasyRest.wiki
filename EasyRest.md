@@ -31,7 +31,8 @@ Database engine is Postgres
 
 ### Technical Capabilities
 *   Register user
-*   Add info
+*   Create restaurant
+*   Add/modify info
 *   Make an order
 *   Languages (NO)
 
