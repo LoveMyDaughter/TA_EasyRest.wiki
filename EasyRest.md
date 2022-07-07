@@ -22,7 +22,9 @@ Database engine is Postgres
 #### User roles
 * Unauthorized
 * * Registration
+* * Log in
 * * 
+
 * Client (Order food, create restaurant(become an owner) )
 * Owner (Manage his restaurants)
 * Moderator (Manage and edit clients and owners)
@@ -30,7 +32,7 @@ Database engine is Postgres
 * Administrator (Manage orders)
 * Waiter (Process the orders)
 
-*   Components/Modules (Reg, restaurants, menues, categories...)
+*   Components/Modules (Reg, restaurants, menus, categories...)
 
 ### Technical Capabilities
 *   Register user
