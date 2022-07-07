@@ -1,3 +1,9 @@
+Product EasyRest = Requirements
+
+Testing based on available documentation
+
+
+## The main points of the test plan
 * a) Test plan identifier;
 * b) Introduction;
 * c) Test items;
