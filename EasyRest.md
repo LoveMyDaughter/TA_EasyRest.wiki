@@ -84,9 +84,9 @@ Database engine is Postgres
 * * Accept order
 * * Assign order
 
-
-
 * Waiter (Process the orders)
+* * Start order
+* * Close order
 
 *   Components/Modules (Reg, restaurants, menus, categories...)
 
