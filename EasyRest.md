@@ -31,7 +31,11 @@ Database engine is Postgres
 * * Choose restaurant
 * * Add item to cart
 * * Submit order
-* * 
+* * Delete order (submitted)
+* * Decline order (unsubmitted)
+* * Add profile photo
+* * Reorder
+* * Create restaurant
 
 * Owner (Manage his restaurants)
 * Moderator (Manage and edit clients and owners)
