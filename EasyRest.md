@@ -1,5 +1,6 @@
 ## Restaurant platform for serving and ordering food
 
+
 ### Product goals
 #### Consumer capabilities:
 Find a restaurant, view its menu, and get info about it. Order food.
