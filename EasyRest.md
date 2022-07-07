@@ -1,14 +1,32 @@
 ## Restaurant platform for serving and ordering food
 
-### Product goals ( for consumers / workers / owners )
-*   Order food
-*   Сustomer service
-*   Add restaurants. Sell food. 
-*   Hiring workers
+### Product goals
+#### Consumer capabilities:
+Find a restaurant, view its menu, and get info about it. Order food.
+#### Owners capabilities:
+Add your restaurant, manage restaurants
+#### Everyone capabilities:
+Personal account, order history, 
 
-### Functionality ( for simple user / architect / business )
-*   Architecture (Frontend /  Backend / DB)
-*   Roles (6 roles)
+
+### Functionality
+#### Architecture
+The product has a client-server architecture
+
+Backend is developed in Python using Pyramid framework
+
+Frontend is developed in React using Material UI framework
+
+Database engine is Postgres
+
+#### User roles
+* Client
+* Owner
+* Moderator
+* Admin
+* Administrator
+* Waiter (Process the order)
+
 *   Components/Modules (Reg, restaurants, menues, categories...)
 
 ### Technical Capabilities
