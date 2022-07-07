@@ -23,7 +23,7 @@ Database engine is Postgres
 * Unauthorized
 * * Registration
 * * Log in
-* * 
+* * Choose restaurant
 
 * Client (Order food, create restaurant(become an owner) )
 * Owner (Manage his restaurants)
