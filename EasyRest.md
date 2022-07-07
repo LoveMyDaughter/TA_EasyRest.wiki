@@ -64,7 +64,7 @@ Database engine is Postgres
 * * Change owner status (ban/unban)
 
 
-* Admin (Manage Moderators)
+* Admin
 * * Log in
 * * Choose restaurant
 * * Add item to cart
@@ -77,9 +77,15 @@ Database engine is Postgres
 * * Change moderator status (ban/unban)
 * * Add moderator
 
+* Administrator
+* * Log in
+* * Choose restaurant
+* * Add item to cart
+* * Accept order
+* * Assign order
 
 
-* Administrator (Manage orders)
+
 * Waiter (Process the orders)
 
 *   Components/Modules (Reg, restaurants, menus, categories...)
