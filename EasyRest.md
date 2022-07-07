@@ -98,9 +98,9 @@ Database engine is Postgres
 *   Languages (NO)
 
 ### Deployment
-*   Allocation
-*   Requirements
-*   Steps  to deploy
+*   Deploy on: localhost / virtual machine / docker
+*   Requirements: Python + PIP
+*   Steps to deploy: See product repo
 
   Product Repo:
   [(https://bitbucket.org/katemalash/easyrest/src/master/)](https://bitbucket.org/katemalash/easyrest/src/master/)
