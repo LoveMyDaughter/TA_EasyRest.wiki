@@ -26,7 +26,7 @@ Database engine is Postgres
 * * Choose restaurant
 * * Add item to cart
 
-* Client (Order food, create restaurant(become an owner) )
+* Client
 * * Log in
 * * Choose restaurant
 * * Add item to cart
@@ -38,6 +38,19 @@ Database engine is Postgres
 * * Create restaurant
 
 * Owner (Manage his restaurants)
+* * Log in
+* * Choose restaurant
+* * Add item to cart
+* * Submit order
+* * Delete order (submitted)
+* * Decline order (unsubmitted)
+* * Add profile photo
+* * Reorder
+* * Create restaurant
+* * Archive restaurant
+* * Manage restaurant
+* * 
+
 * Moderator (Manage and edit clients and owners)
 * Admin (Manage Moderators)
 * Administrator (Manage orders)
