@@ -37,7 +37,7 @@ Database engine is Postgres
 * * Reorder
 * * Create restaurant
 
-* Owner (Manage his restaurants)
+* Owner
 * * Log in
 * * Choose restaurant
 * * Add item to cart
@@ -49,9 +49,21 @@ Database engine is Postgres
 * * Create restaurant
 * * Archive restaurant
 * * Manage restaurant
-* * 
 
 * Moderator (Manage and edit clients and owners)
+* * Log in
+* * Choose restaurant
+* * Add item to cart
+* * Submit order
+* * Delete order (submitted) !check
+* * Decline order (resubmitted) !check
+* * Reorder !check
+* * Restore (archived) restaurant
+* * Change rest. status (Approve/Disapprove)
+* * Change user status (ban/unban)
+* * Change owner status (ban/unban)
+
+
 * Admin (Manage Moderators)
 * Administrator (Manage orders)
 * Waiter (Process the orders)
