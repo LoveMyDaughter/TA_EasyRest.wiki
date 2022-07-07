@@ -24,8 +24,11 @@ Database engine is Postgres
 * * Registration
 * * Log in
 * * Choose restaurant
+* * Add item to cart
 
 * Client (Order food, create restaurant(become an owner) )
+* * 
+
 * Owner (Manage his restaurants)
 * Moderator (Manage and edit clients and owners)
 * Admin (Manage Moderators)
