@@ -20,12 +20,12 @@ Frontend is developed in React using Material UI framework
 Database engine is Postgres
 
 #### User roles
-* Client
-* Owner
-* Moderator
-* Admin
-* Administrator
-* Waiter (Process the order)
+* Client (Order food, create restaurant(become an owner) )
+* Owner (Manage his restaurants)
+* Moderator (Manage and edit clients and owners)
+* Admin (Manage Moderators)
+* Administrator (Manage orders)
+* Waiter (Process the orders)
 
 *   Components/Modules (Reg, restaurants, menues, categories...)
 
