@@ -57,17 +57,10 @@ Database engine is Postgres
   * Delete administrator
 
 * Moderator
-* * Log in
-* * Choose restaurant
-* * Add item to cart
-* * ~~Submit order~~
-* * ~~Delete order (submitted)~~
-* * ~~Decline order (unsubmitted)~~
-* * ~~Reorder~~
-* * Restore (archived) restaurant
-* * Change rest. status (Approve/Disapprove)
-* * Change client status (ban/unban)
-* * Change owner status (ban/unban)
+  * Restore restaurant
+  * Approve/Disapprove restaurant
+  * Change client status
+  * Change owner status
 
 * Admin
 * * Log in
