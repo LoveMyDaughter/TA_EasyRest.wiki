@@ -29,10 +29,10 @@ Database engine is Postgres
 #### User roles
 
 * Unauthorized
-  * Sign up
-  * Sign in
-  * Choose a restaurant
-  * Add item to cart
+ * Sign up
+ * Sign in
+ * Choose a restaurant
+ * Add item to cart
 
 * Client
 * * Submit order
