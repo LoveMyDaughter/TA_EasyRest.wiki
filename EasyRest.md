@@ -29,18 +29,18 @@ Database engine is Postgres
 #### User roles
 
 * Unauthorized
- * Sign up
- * Sign in
- * Choose a restaurant
- * Add item to cart
+  * Sign up
+  * Sign in
+  * Choose a restaurant
+  * Add item to cart
 
 * Client
-* * Submit order
-* * Decline order
-* * ~~Delete order (submitted)~~
-* * Add profile photo
-* * Reorder
-* * Create restaurant
+ * Submit order
+ * Decline order
+ * ~~Delete order (submitted)~~
+ * Add profile photo
+ * Reorder
+ * Create restaurant
 
 * Owner
 * * Log in
