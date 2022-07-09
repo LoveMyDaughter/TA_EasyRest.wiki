@@ -70,11 +70,8 @@ Database engine is Postgres
   
 
 * Administrator
-* * Log in
-* * Choose restaurant
-* * Add item to cart
-* * Accept order
-* * Assign order
+  * Accept order
+  * Assign order
 
 * Waiter
 * * Log in
