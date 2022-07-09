@@ -1,7 +1,7 @@
 Welcome to the TA_EasyRest wiki!
 
 ## Description
-Product description
+This is a test automation project for testing the Easyrest product.
 
 
 ## Test Plan
