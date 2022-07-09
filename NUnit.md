@@ -1,10 +1,12 @@
+## Description
+NUnit is a unit testing framework for .NET.
+
+
 ## Usage
 
-This framework is used for writing tests in Visual Studio.
+We use the "NUnit Test Project" type for our project in VisualStudio to be able to apply NUnit.
 
-We use the "NUnit Test Project" type for our project to be able to apply NUnit.
-
-It's already integrated into VS ver. 2022.\
+It's already integrated into VS ver. 2022.
 
 
 ## NuGet Packages
