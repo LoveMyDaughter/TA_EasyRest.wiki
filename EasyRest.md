@@ -35,12 +35,12 @@ Database engine is Postgres
   * Add item to cart
 
 * Client
- * Submit order
- * Decline order
- * ~~Delete order (submitted)~~
- * Add profile photo
- * Reorder
- * Create restaurant
+  * Submit order
+  * Decline order
+  * ~~Delete order (submitted)~~
+  * Add profile photo
+  * Reorder
+  * Create restaurant
 
 * Owner
 * * Log in
