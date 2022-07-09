@@ -63,17 +63,11 @@ Database engine is Postgres
   * Change owner status
 
 * Admin
-* * Log in
-* * Choose restaurant
-* * Add item to cart
-* * ~~Submit order~~
-* * ~~Delete order (submitted)~~
-* * ~~Decline order (unsubmitted)~~
-* * ~~Reorder~~
-* * Change client status (ban/unban)
-* * Change owner status (ban/unban)
-* * Change moderator status (ban/unban)
-* * Add moderator
+  * ~~Change client status~~
+  * ~~Change owner status~~
+  * Add moderator
+  * Change moderator status
+  
 
 * Administrator
 * * Log in
