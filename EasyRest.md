@@ -43,17 +43,18 @@ Database engine is Postgres
   * Create restaurant
 
 * Owner
-* * Log in
-* * Choose restaurant
-* * Add item to cart
-* * Submit order
-* * Delete order (submitted)
-* * Decline order (unsubmitted)
-* * Add profile photo
-* * Reorder
-* * Create restaurant
-* * Archive restaurant
-* * Manage restaurant
+  * ~~Add profile photo~~
+  * ~~Create restaurant~~
+  * Archive restaurant
+  * Edit restaurant
+  * Create menu
+  * Delete menu
+  * Edit menu
+  * Change menu status (Primary)
+  * Add waiter
+  * Delete waiter
+  * Add administrator
+  * Delete administrator
 
 * Moderator
 * * Log in
