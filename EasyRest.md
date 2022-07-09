@@ -74,11 +74,8 @@ Database engine is Postgres
   * Assign order
 
 * Waiter
-* * Log in
-* * Choose restaurant
-* * Add item to cart
-* * Start order
-* * Close order
+  * Start order
+  * Close order
 
 ### Technical Capabilities
 *   Register user
