@@ -1,4 +1,11 @@
 * Testing is based on available [product documentation](./EasyRest)
+* Test design (design techniques)
+* Test type
+* Testing stages (List stages. Indicate our approach to each stage)
+* Testing documentation (UseCases + Traceability Matrix)
+* Test execution (describe)
+* Testing procedure (our sequence of actions)
+* Test summary 
 
 
 ***
