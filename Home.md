@@ -2,10 +2,11 @@ Welcome to the TA_EasyRest wiki!
 
 ## Description
 This is a test automation project for testing the Easyrest product.
-A  [Test Strategy](https://github.com/LoveMyDaughter/TA_EasyRest/wiki#test-strategy) is chosen for this goal and a Test Plan document is defined.
+A  [Test Strategy](#test-strategy) is chosen for this goal and a [Test Plan](#test-plan) document is defined.
 
 ## Test Strategy
-
+*
+* 
 
 ## Test Plan
 Main [test plan](./TestPlan) describes the scope, approach, resources, and schedule of intended test activities for the [product](#easyrest). 
