@@ -1,4 +1,4 @@
-* Testing is based on [available documentation](./EasyRest)
+* Testing is based on available [product documentation](./EasyRest)
 
 
 ***
