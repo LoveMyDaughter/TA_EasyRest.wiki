@@ -37,7 +37,6 @@ Database engine is Postgres
 * Client
   * Submit order
   * Decline order
-  * ~~Delete order (submitted)~~
   * Add profile photo
   * Reorder
   * Create restaurant
