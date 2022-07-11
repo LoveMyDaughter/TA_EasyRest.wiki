@@ -1,22 +1,22 @@
-Product EasyRest = Requirements
-
-Testing based on available documentation
+* Testing is based on [available documentation](./EasyRest)
 
 
-## The main points of the test plan
-* a) Test plan identifier;
-* b) Introduction;
-* c) Test items;
-* d) Features to be tested;
-* e) Features not to be tested;
-* f) Approach;
-* g) Item pass/fail criteria;
-* h) Suspension criteria and resumption requirements;
-* i) Test deliverables;
-* j) Testing tasks;
-* k) Environmental needs;
-* l) Responsibilities;
-* m) Staffing and training needs;
-* n) Schedule;
-* o) Risks and contingencies;
-* p) Approvals.
+***
+
+* The main points of the test plan
+  * Test Plan identifier
+  * Introduction
+  * Test items
+  * Features to be tested
+  * Features not to be tested
+  * Approach
+  * Item pass/fail criteria
+  * Suspension criteria and resumption requirements
+  * Test deliverables
+  * Testing tasks
+  * Environmental needs
+  * Responsibilities
+  * Staffing and training needs
+  * Schedule
+  * Risks and contingencies
+  * Approvals
