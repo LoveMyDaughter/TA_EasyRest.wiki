@@ -5,7 +5,7 @@
 * Testing documentation (UseCases + Traceability Matrix)
 * Test execution (describe)
 * Testing procedure (our sequence of actions)
-* Test summary 
+* Test summary (ReportPortal ?)
 
 
 ***
