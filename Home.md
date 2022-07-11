@@ -5,7 +5,7 @@ This is a test automation project for testing the [Easyrest product](#easyrest).
 A  [Test Strategy](#test-strategy) is chosen for this goal and a [Test Plan](#test-plan) document is defined.
 
 ## Test Strategy
-[Test strategy](./TestStrategy)
+[Test strategy](./test-strategy)
 
 ## Test Plan
 Main [test plan](./TestPlan) describes the scope, approach, resources, and schedule of intended test activities for the [product](#easyrest). 
