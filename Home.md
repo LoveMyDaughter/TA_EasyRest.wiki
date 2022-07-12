@@ -16,7 +16,7 @@ Product to be tested: [Easyrest](./EasyRest)
 
 
 ## Working environment
-Github, VisualStudio 2022, Chrome
+Github, VisualStudio 2022, Windows command line, Chrome
 
 
 ## Tools
