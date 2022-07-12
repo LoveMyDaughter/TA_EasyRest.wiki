@@ -4,7 +4,7 @@
 * Test type
 * Testing stages (List stages. Indicate our approach to each stage)
 * Testing documentation (UseCases + Traceability Matrix)
-* Working [environment](#working-environment) and [toolset](#tools) for testing
+* Working [environment](home#working-environment) and [toolset](#tools) for testing
 * Test execution (describe)
 * Testing procedure (our sequence of actions + schedule)
 * Risk analysis
