@@ -5,7 +5,8 @@
 * Testing stages (List stages. Indicate our approach to each stage)
 * Testing documentation (UseCases + Traceability Matrix)
 * Test execution (describe)
-* Testing procedure (our sequence of actions)
+* Testing procedure (our sequence of actions + schedule)
+* Risk analysis
 * Test summary (ReportPortal ?)
 
 
