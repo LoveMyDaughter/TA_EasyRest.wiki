@@ -1,4 +1,5 @@
 * Testing is based on available [product documentation](./EasyRest)
+* Performing testing, we follow a certain [strategy](./test-strategy)
 * Test design (design techniques)
 * Test type
 * Testing stages (List stages. Indicate our approach to each stage)
