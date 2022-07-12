@@ -58,7 +58,7 @@ Database engine is Postgres
 * Moderator
   * Restore restaurant
   * Approve/Disapprove restaurant
-  * Change client status
+  * Change user status
   * Change owner status
 
 * Admin
