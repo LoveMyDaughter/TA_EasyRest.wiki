@@ -44,7 +44,7 @@ Database engine is Postgres
 * Owner
   * Archive restaurant
   * Edit restaurant
-  * Create menu
+  * Edit menu
   * _Delete menu_
   * Edit menu
   * Sort menu list dishes
