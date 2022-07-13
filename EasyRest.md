@@ -42,18 +42,15 @@ Database engine is Postgres
   * Create restaurant
 
 * Owner
-  * ~~Add profile photo~~
-  * ~~Create restaurant~~
   * Archive restaurant
   * Edit restaurant
   * Create menu
   * Delete menu
   * Edit menu
+  * Sort menu list dishes
   * Change menu status (Primary)
-  * Add waiter
-  * Delete waiter
-  * Add administrator
-  * Delete administrator
+  * Add/Delete waiter
+  * Add/Delete administrator
 
 * Moderator
   * Restore restaurant
@@ -62,8 +59,6 @@ Database engine is Postgres
   * Change owner status
 
 * Admin
-  * ~~Change client status~~
-  * ~~Change owner status~~
   * Add moderator
   * Change moderator status
   
@@ -71,6 +66,7 @@ Database engine is Postgres
 * Administrator
   * Accept order
   * Assign order
+
 
 * Waiter
   * Start order
