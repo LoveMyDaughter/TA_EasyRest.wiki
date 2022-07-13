@@ -32,7 +32,7 @@ Database engine is Postgres
   * Sign up
   * Sign in
   * Choose a restaurant
-  * Add item to cart
+  * Add items to cart
 
 * Client
   * Submit order
