@@ -47,7 +47,7 @@ Database engine is Postgres
   * Edit menu
   * Delete dishes from menu
   * Sort menu list dishes
-  * Edit menu
+  * Add menu item
   * Change menu status (Primary)
   * Add/Delete waiter
   * Add/Delete administrator
