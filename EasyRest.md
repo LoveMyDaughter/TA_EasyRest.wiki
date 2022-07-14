@@ -72,14 +72,14 @@ Database engine is Postgres
   * Start order
   * Close order
 
-### Technical Capabilities
+## Technical Capabilities
 *   Register user
 *   Create restaurant
 *   Add/modify info
 *   Make an order
 *   Languages (NO)
 
-### Deployment
+## Deployment
 *   Deploy on: localhost / virtual machine / docker
 *   Requirements: Python + PIP
 *   Steps to deploy: See product repo
