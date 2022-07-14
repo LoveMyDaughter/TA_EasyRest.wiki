@@ -7,26 +7,5 @@
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
 * Test execution (describe)
 * Testing procedure (our sequence of actions + schedule)
-* Risk analysis
-* Test summary (ReportPortal ?)
-
-
-***
-
-* The main points of the test plan
-  * Test Plan identifier
-  * Introduction
-  * Test items
-  * Features to be tested
-  * Features not to be tested
-  * Approach
-  * Item pass/fail criteria
-  * Suspension criteria and resumption requirements
-  * Test deliverables
-  * Testing tasks
-  * Environmental needs
-  * Responsibilities
-  * Staffing and training needs
-  * Schedule
-  * Risks and contingencies
-  * Approvals
+* [Risk analysis](./risk-matrix)
+* Test summary (ReportPortal)
