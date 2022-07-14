@@ -3,7 +3,7 @@
 * Test design (design techniques)
 * Test type
 * Testing stages (List stages. Indicate our approach to each stage)
-* Testing documentation (UseCases + Traceability Matrix)
+* Testing documentation [Traceability Matrix](./requirement-matrix)
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
 * Test execution (describe)
 * Testing procedure (our sequence of actions + schedule)
