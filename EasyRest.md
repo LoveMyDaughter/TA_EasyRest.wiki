@@ -82,10 +82,8 @@ Database engine is Postgres
 ## Deployment
 *   Deploy on: localhost / virtual machine / docker
 *   Requirements: Python + PIP
-*   Steps to deploy: See product repo
+*   Steps to deploy: See [product repo](https://bitbucket.org/katemalash/easyrest/src/master/)](https://bitbucket.org/katemalash/easyrest/src/master/)
 
-  Product Repo:
-  [(https://bitbucket.org/katemalash/easyrest/src/master/)](https://bitbucket.org/katemalash/easyrest/src/master/)
 
   If you deploy Easyrest on docker:
 *   change local port 8880 to 3000 for frontend container in file "docker-compose.yml"
