@@ -1,5 +1,6 @@
 | ID | Test scenario | Test |
-|---|---|
+| ---| ------------- | ---- |
+
 Req 0.1|Sign up with valid info|X|
 Req 0.2|Sign in with valid credentials|X|
 Req 0.3|Show details of selected restaurant|X|
