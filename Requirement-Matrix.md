@@ -1,4 +1,4 @@
-ID|Test scenario|Test|
+| ID | Test scenario | Test |
 |---|---|
 Req 0.1|Sign up with valid info|X|
 Req 0.2|Sign in with valid credentials|X|
