@@ -12,7 +12,6 @@
   * Test results analysis
 * Testing documentation [Traceability Matrix](./requirement-matrix)
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
-* Test execution (describe)
-* Testing procedure (our sequence of actions + schedule)
+* Testing procedure (execution and schedule)
 * [Risk analysis](./risk-matrix)
 * Test summary (ReportPortal)
