@@ -2,7 +2,14 @@
 * Performing testing, we follow a certain [strategy](./test-strategy)
 * Test design (design techniques)
 * Test type: Functional UI testing
-* Testing stages (List stages. Indicate our approach to each stage)
+* Testing stages:
+  * Product analysis
+  * Test toolset setup
+  * Test planning
+  * Requirement analysis
+  * Test document design and development
+  * Test execution
+  * Test results analysis
 * Testing documentation [Traceability Matrix](./requirement-matrix)
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
 * Test execution (describe)
