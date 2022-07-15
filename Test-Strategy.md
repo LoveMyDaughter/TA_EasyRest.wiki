@@ -1,5 +1,11 @@
-* Testing objectives 
-* Methods of testing 
+* Test items
+* Features to be tested
+* Features not to be tested
+* Features pass or fail criteria
 * Total time for testing
-* Resources required for the project 
+* Suspension criteria
 * Testing environment
+* Resources required for the project 
+* Staff and training needs
+* Responsibilities
+
