@@ -32,7 +32,7 @@ Req_5.2|Assign order|3||||||X|X|||||||||||||||||X||
 Req_6.1|Start order|3|||||||X||||||||||||||||||X|X
 Req_6.2|Close order|2|||||||X|||||||||||||||||||X
 
-## RTM ver.1
+## Requirements
 |ID|Test scenario|Test|
 |--|-------------|----|
 |Req 0.1|Sign up with valid info|X|
