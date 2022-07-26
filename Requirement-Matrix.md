@@ -33,7 +33,7 @@ Req_6.1|Start order|3|||||||X||||||||||||||||||X|X
 Req_6.2|Close order|2|||||||X|||||||||||||||||||X
 
 ## Requirements
-|ID|Test scenario|Test|
+|ID|Requirement name|Test|
 |--|-------------|----|
 |Req 0.1|Sign up with valid info|X|
 |Req 0.2|Sign in with valid credentials|X|
