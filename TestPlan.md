@@ -5,7 +5,7 @@
 * Testing stages:
   * Product analysis
   * Test toolset setup
-  * Test strategy development
+  * Initial test flow analysis
   * Test planning
   * Requirement analysis
   * Test document design and development
