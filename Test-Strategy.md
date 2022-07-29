@@ -10,15 +10,6 @@ It consists of the testing pyramid itself and a description of the testing level
 
 ![image](https://user-images.githubusercontent.com/14205615/181721994-1fc940b0-73c6-42a2-a902-71748f17e957.png)
 
-
-* Test items
-* Features to be tested
-* Features not to be tested
-* Features pass or fail criteria
-* Total time for testing
-* Suspension criteria
-* Testing environment
-* Resources required for the project 
-* Staff and training needs
-* Responsibilities
+## Testing Types
+Includes a list of all types of planned tests on the project, as well as their goals, process features for each type, and end criteria
 
