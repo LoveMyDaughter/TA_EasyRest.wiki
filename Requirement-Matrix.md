@@ -36,7 +36,7 @@ TC_6.2||X||X|X||||X|||||||||X|X|X||||||||X|X
 ## Requirements
 |ID|Requirement name|
 |--|-------------|
-|Req 0.1|Sign up with valid info|X|
+|Req 0.1|Sign up
 |Req 0.2|Sign in with valid credentials|X|
 |Req 0.3|Show details of selected restaurant|X|
 |Req 0.4|Add item to cart|X|
