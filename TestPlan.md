@@ -11,7 +11,7 @@
   * Test document design and development
   * Test execution
   * Test results analysis
-* Testing documentation [Traceability Matrix](./requirement-matrix)
+* Testing documentation: Use Cases, [Traceability Matrix](./requirement-matrix)
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
 * Testing procedure (execution and schedule)
 * [Risk analysis](./risk-matrix)
