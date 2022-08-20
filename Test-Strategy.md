@@ -3,10 +3,12 @@ This document is common to the entire project. It does not change often, describ
 
 ***
 
-## Testing Levels
-It consists of the testing pyramid itself and a description of the testing levels.
+## Testing Pyramid
+According to the testing pyramid, we have a current flow.
 
 ![image](https://user-images.githubusercontent.com/14205615/181721994-1fc940b0-73c6-42a2-a902-71748f17e957.png)
+
+
 
 ## Testing Types
 Includes a list of all types of planned tests on the project, as well as their goals, process features for each type, and end criteria
