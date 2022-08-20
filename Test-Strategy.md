@@ -2,8 +2,6 @@ This document is common to the entire project. It does not change often, describ
 
 
 ***
-## Testing Approach
-This part describes the types of tests that will be used during product testing, the testing pyramid on the project and its stack, and also prioritizes such types of tests.
 
 ## Testing Levels
 It consists of the testing pyramid itself and a description of the testing levels.
