@@ -6,7 +6,8 @@ This document is common to the entire project. It does not change often, describ
 ## Testing Pyramid
 According to the testing pyramid, we have a current flow.
 
-![image](https://user-images.githubusercontent.com/14205615/181721994-1fc940b0-73c6-42a2-a902-71748f17e957.png)
+![TestPyramid](https://user-images.githubusercontent.com/14205615/185729196-99cb0c0e-3aee-4511-902b-d252488cb249.jpg)
+
 
 
 
