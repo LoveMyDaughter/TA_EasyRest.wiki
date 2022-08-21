@@ -1,6 +1,6 @@
 According to the testing pyramid, we have a current testing flow.
 
-***
+
 
 |Stages|When|Where|How|Responsible persons|Notes|
 |-|-|-|-|-|-|
