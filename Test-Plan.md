@@ -1,3 +1,7 @@
+## [EasyRest](./easyrest) web application testing
+### Prepared by [devteam](#devteam)
+
+
 * Testing is based on available [product documentation](./EasyRest)
 * Performing testing, we follow a certain [strategy](./test-strategy)
 * Test design (design techniques)
