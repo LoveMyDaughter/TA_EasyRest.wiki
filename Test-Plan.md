@@ -23,6 +23,10 @@ See product [user roles](./easyrest#user-roles)
 #### Features not to be tested
 See [unavailable functionality](./easyrest#unavailable-functionality)
 #### Roles & Responsibilities
+Andrii Shalavylo - project structure, layers logic, tests
+Anton Tsvihun - project & reporting deployment, tests, documentation
+Sofia Stetsyuk - project structure, tests, reporting
+Tetiana Rezhytska - tests, reporting, documentation
 
 * Test design (design techniques)
 * Test type: Functional UI testing
