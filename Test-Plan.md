@@ -21,7 +21,7 @@ Tests are passed, app & DB are restored to the previous condition
 #### Features to be tested
 See product [user roles](./easyrest#user-roles)
 #### Features not to be tested
-See [unavailable functionality](./easyrest#unvailable-functionality)
+See [unavailable functionality](./easyrest#unavailable-functionality)
 
 * Test design (design techniques)
 * Test type: Functional UI testing
