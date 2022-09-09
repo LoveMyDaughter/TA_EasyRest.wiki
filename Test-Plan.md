@@ -29,11 +29,7 @@ See [unavailable functionality](./easyrest#unavailable-functionality)
 * Tetiana Rezhytska - tests, reporting, documentation
 #### Tools
 See [toolset](./#tools)
-#### Risks
+#### Risks analysis
 See [Risk Matrix](./risk-matrix)
-
-* Testing documentation: Use Cases, [Traceability Matrix](./requirement-matrix)
-* Working [environment](.#working-environment) and [toolset](.#tools) for testing
-* Testing procedure (execution and schedule)
-* [Risk analysis](./risk-matrix)
-* Test summary (ReportPortal)
+#### Test summary
+See [ReportPortal](./reportportal)
