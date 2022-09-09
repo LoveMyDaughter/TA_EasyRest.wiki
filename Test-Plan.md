@@ -1,5 +1,5 @@
 ## [EasyRest](./easyrest) web application testing
-### Prepared by [devteam](#devteam)
+### Prepared by [devteam](./#devteam)
 
 
 * Testing is based on available [product documentation](./EasyRest)
