@@ -87,7 +87,7 @@ Database engine is Postgres
 *   Deploy on: localhost / virtual machine / docker
 *   Requirements: Python + PIP
 *   Steps to local deploy: See [product repo](https://bitbucket.org/katemalash/easyrest/src/master/)
-*   Steps to remote deploy:
+*   Steps to remote deploy: [Deployment on AWS]()
 
 
   If you deploy Easyrest on docker:
