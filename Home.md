@@ -8,7 +8,7 @@ A  [Test Strategy](#test-strategy) is chosen for this goal and a [Test Plan](#te
 [Test strategy](./test-strategy) proceeds from a product (quality) [risk analysis](./risk-matrix) and defines the testing approach to achieve the testing objective. 
 
 ## Test Plan
-Main [test plan](./TestPlan) describes the scope, approach, resources, and schedule of intended test activities for the [product](#easyrest). 
+Main [test plan](./Test-Plan) describes the scope, approach, resources, and schedule of intended test activities for the [product](#easyrest). 
 
 
 ## Easyrest
