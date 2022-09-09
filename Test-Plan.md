@@ -11,6 +11,9 @@ Execute tests corresponding to the product roles and analyze results.
 #### Testing strategy
 See [test strategy](./test-strategy)
 #### Hardware Requirements
+Desirable CPU: Inter Core i3 or higher, 8-16 Gb memory, SSD
+#### Environment
+See [working environment](./#working-environment)
 
 
 * Test design (design techniques)
