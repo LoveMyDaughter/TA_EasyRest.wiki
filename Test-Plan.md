@@ -11,9 +11,15 @@ Execute tests corresponding to the product roles and analyze results.
 #### Testing strategy
 See [test strategy](./test-strategy)
 #### Hardware Requirements
-Desirable CPU: Inter Core i3 or higher, 8-16 Gb memory, SSD
+Desirable Intel Core i3 CPU or higher, 8-16 Gb memory, SSD
 #### Environment
 See [working environment](./#working-environment)
+#### Test schedule
+Daily at 11:00. On demand
+#### Acceptance criteria
+Tests are passed, app & DB are restored to the previous condition
+#### Features to be tested
+See product [user roles](./easyrest#user-roles)
 
 
 * Test design (design techniques)
