@@ -3,7 +3,16 @@ Prepared by [devteam](./#devteam)
 
 
 #### Objectives
-* Performing testing, we follow a certain [strategy](./test-strategy)
+Maximum cover with UI tests of the [product](./easyrest)
+#### Tasks
+Execute tests corresponding to the product roles and analyze results.
+#### Scope
+26 smoke tests based on test cases
+#### Testing strategy
+See [test strategy](./test-strategy)
+#### Hardware Requirements
+
+
 * Test design (design techniques)
 * Test type: Functional UI testing
 * Testing stages:
