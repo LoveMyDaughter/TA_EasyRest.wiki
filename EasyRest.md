@@ -72,9 +72,13 @@ Database engine is Postgres
   * Start order
   * Close order
 
-## Unavailable functionality
+## Unavailable Functionality
 *   Change languages
-*   
+*   Upload images
+*   Remove user
+*   Add item in menu
+*   Delete dish from menu
+*   Sorting data
 
 ## Technical Capabilities
 *   Register user
