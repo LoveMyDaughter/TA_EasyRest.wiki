@@ -72,6 +72,10 @@ Database engine is Postgres
   * Start order
   * Close order
 
+## Unavailable functionality
+*   Change languages
+*   
+
 ## Technical Capabilities
 *   Register user
 *   Create restaurant
@@ -81,9 +85,6 @@ Database engine is Postgres
 *   Create administrator
 *   Create waiter
 *   Make an order
-
-## Unavailable functionality
-*   Change languages 
 
 ## Deployment
 *   Deploy on: localhost / virtual machine / docker
