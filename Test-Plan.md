@@ -1,8 +1,8 @@
 ## [EasyRest](./easyrest) web application testing
-### Prepared by [devteam](./#devteam)
+Prepared by [devteam](./#devteam)
 
 
-* Testing is based on available [product documentation](./EasyRest)
+#### Objectives
 * Performing testing, we follow a certain [strategy](./test-strategy)
 * Test design (design techniques)
 * Test type: Functional UI testing
