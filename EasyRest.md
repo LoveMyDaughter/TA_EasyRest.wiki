@@ -81,7 +81,9 @@ Database engine is Postgres
 *   Create administrator
 *   Create waiter
 *   Make an order
-*   Languages (NO)
+
+## Unavailable functionality
+*   Change languages 
 
 ## Deployment
 *   Deploy on: localhost / virtual machine / docker
