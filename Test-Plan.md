@@ -17,7 +17,7 @@ See [working environment](./#working-environment)
 #### Test schedule
 Daily at 11:00. On demand
 #### Acceptance criteria
-Tests are passed, app & DB are restored to the previous condition
+Tests are passed, app & DB are restored to the previous condition. Bugs aren't processed
 #### Features to be tested
 See product [user roles](./easyrest#user-roles)
 #### Features not to be tested
@@ -29,6 +29,8 @@ See [unavailable functionality](./easyrest#unavailable-functionality)
 * Tetiana Rezhytska - tests, reporting, documentation
 #### Tools
 See [toolset](./#tools)
+#### Risks
+See [Risk Matrix](./risk-matrix)
 
 * Testing documentation: Use Cases, [Traceability Matrix](./requirement-matrix)
 * Working [environment](.#working-environment) and [toolset](.#tools) for testing
