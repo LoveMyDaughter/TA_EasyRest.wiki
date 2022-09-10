@@ -3,7 +3,7 @@ Prepared by [devteam](./#devteam)
 
 
 #### Objectives
-Maximum cover with UI tests of the [product](./easyrest)
+Cover the [product](./easyrest) with functional UI tests to check the ability to perform the [main tasks](./easyrest#user-roles) based on the requirements.
 #### Tasks
 Execute tests corresponding to the product roles and analyze results.
 #### Scope
