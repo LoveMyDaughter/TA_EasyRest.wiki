@@ -15,7 +15,7 @@ Desirable Intel Core i3 CPU or higher, 8-16 Gb memory, SSD
 #### Environment
 See [working environment](./#working-environment)
 #### Test schedule
-Daily at 11:00. On demand
+Daily at 00:00. On demand
 #### Acceptance criteria
 Tests are passed, app & DB are restored to the previous condition. Bugs aren't processed
 #### Features to be tested
