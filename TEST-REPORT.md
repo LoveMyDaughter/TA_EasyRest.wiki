@@ -53,7 +53,8 @@ TC_6.2|UNPROCESSED|Close order|Andrii Shalavylo|High
 Defects were not processed because there was no such task
 
 ### Test Assessment
-There were more than half of all tests done. All were passed. The rest of the planned tests weren't done because of the lack of time.
+There were more than half of all tests done. All were passed. The rest of the planned tests weren't done because of the lack of time. Not all tests with high priority were processed, and this influences the product functionality evaluation.
 
 ### Test Results
-There is a big difference between testing a locally deployed app & remote deployed app. The second variant is close to production.
+The result of the testing is 15 tests of 28 total planned tests, which is 54% - this is the requirement test coverage.
+Also, there is a big difference between testing a locally deployed app & remote deployed app. The second variant immitates production. In the end, we only take into account remote testing.
