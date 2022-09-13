@@ -7,7 +7,7 @@ Version 1.0 / 19.09.2022
 To provide a summary of the results of tests performed as outlined within this document.
 
 ### Test Summary
-     Total test planned     |     28     v
+     Total test planned     |     28     
 |-|-|
 Passed|15
 Failed|0
