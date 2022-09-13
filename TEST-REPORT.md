@@ -7,14 +7,14 @@ Version 1.0 / 19.09.2022
 To provide a summary of the results of tests performed as outlined within this document.
 
 ### Test Summary
-Total test planned|26
+Total test planned|28
 |-|-|
 Passed|15
 Failed|0
 Pending|0
 In progress|0
 Blocked|0
-Unprocessed|11
+Unprocessed|13
 
 
 ### Defects
