@@ -7,7 +7,7 @@ Version 1.0 / 19.09.2022
 To provide a summary of the results of tests performed as outlined within this document.
 
 ### Test Summary
-     Total test planned     |     28     
+Total test planned|28
 |-|-|
 Passed|15
 Failed|0
@@ -16,7 +16,7 @@ In progress|0
 Blocked|0
 Unprocessed|13
 
-### Detailed Test Summary
+### Test Description
 TC|Test Result|Function|Test Owner|Priority
 |-|-|-|-|-|
 TC_0.1|UNPROCESSED|Sign up|Andrii Shalavylo|High
