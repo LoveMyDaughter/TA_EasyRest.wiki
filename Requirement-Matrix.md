@@ -62,6 +62,6 @@ TC_6.2||X||X|X||||X|||||||||X|X|X||||||||X|X
 |Req 4.1|Add moderator
 |Req 4.2|Change moderator status
 |Req 5.1|Accept order
-|Req 5.2|Assign order
+|Req 5.2|Assign waiter
 |Req 6.1|Start order
 |Req 6.2|Close order
