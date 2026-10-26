@@ -7,7 +7,8 @@ Cover the [product](./easyrest) with functional UI tests to check the ability to
 #### Tasks
 Execute tests corresponding to the product roles and analyze results.
 #### Scope
-28 smoke tests based on test cases
+28 smoke tests based on test cases.
+Test cases are created based on the [Use Cases](https://docs.google.com/spreadsheets/d/1P4dZW_nUAlLx2vkYfri5TR4A-8g4pZ2Nin3s0LoleZE/edit?usp=sharing).
 #### Testing strategy
 See [test strategy](./test-strategy)
 #### Hardware Requirements
