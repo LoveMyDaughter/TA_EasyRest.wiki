@@ -1,4 +1,4 @@
-## TA_EasyRest test summary report
+## v1. TA_EasyRest test summary report
 Version 1.0 / 19.09.2022
 
 ***
