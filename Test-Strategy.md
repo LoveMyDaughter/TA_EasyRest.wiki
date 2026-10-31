@@ -1,4 +1,4 @@
-According to the testing pyramid, we have a current testing flow.
+According to the testing pyramid, here is a testing flow.
 
 
 
